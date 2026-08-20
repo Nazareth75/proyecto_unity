@@ -2,5 +2,8 @@ using UnityEngine;
 
 public class PlayerController : MonoBehaviour
 {
-    public float velocidad = 5f;
+    void Start()
+    {
+        Debug.Log("Proyecto trabajando en rama1");
+    }
 }
